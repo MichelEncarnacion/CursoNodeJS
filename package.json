@@ -1,0 +1,22 @@
+{
+  "name": "webserver",
+  "version": "0.2.0",
+  "description": "Proyecto que crea un servidor web",
+  "keywords": [
+    "javascript",
+    "nodejs",
+    "express",
+    "hsb"
+  ],
+  "license": "ISC",
+  "author": "Michel Encarnacion Dionicio",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "node app"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "hbs": "^4.2.0"
+  }
+}
